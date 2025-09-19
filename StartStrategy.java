@@ -1,4 +1,3 @@
 public interface StartStrategy {
-    // normal start
-    public void startingStrategy();
+    void apply(java.util.Collection<Player> players);
 }

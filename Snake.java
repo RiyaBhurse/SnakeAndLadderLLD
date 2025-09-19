@@ -1,14 +1,6 @@
 public class Snake extends Entity {
     @Override
-    void move() {
-        System.out.println("Snake Moved");
+    public int apply(int from) {
+        return end;
     }
-    @Override
-    public Entity clone() {
-        Snake snake = new Snake();
-        snake.start = this.start;
-        snake.end = this.end;
-        return snake;
-    }
-
 }
